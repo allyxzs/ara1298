@@ -1,0 +1,86 @@
+{
+  "items": [
+    {
+      "sku": "CAF-250",
+      "name": "Ground coffee 250 g",
+      "category": "grocery",
+      "stock": 4,
+      "min_stock": 12,
+      "price": 18.9,
+      "cost": 11.2,
+      "sold_7d": 35
+    },
+    {
+      "sku": "ARR-5K",
+      "name": "Rice 5 kg",
+      "category": "grocery",
+      "stock": 26,
+      "min_stock": 10,
+      "price": 27.5,
+      "cost": 19.8,
+      "sold_7d": 21
+    },
+    {
+      "sku": "DET-1L",
+      "name": "Laundry detergent 1 L",
+      "category": "cleaning",
+      "stock": 0,
+      "min_stock": 8,
+      "price": 14.9,
+      "cost": 8.6,
+      "sold_7d": 14
+    },
+    {
+      "sku": "SAB-90",
+      "name": "Bar soap 90 g",
+      "category": "hygiene",
+      "stock": 140,
+      "min_stock": 30,
+      "price": 3.5,
+      "cost": 1.7,
+      "sold_7d": 70,
+      "price_changed": true
+    },
+    {
+      "sku": "VEL-12",
+      "name": "Candle pack x12",
+      "category": "home",
+      "stock": 48,
+      "min_stock": 6,
+      "price": 22.0,
+      "cost": 12.0,
+      "sold_7d": 0
+    },
+    {
+      "sku": "CHO-100",
+      "name": "Chocolate bar 100 g",
+      "category": "grocery",
+      "stock": 60,
+      "min_stock": 20,
+      "price": 8.9,
+      "cost": 4.9,
+      "sold_7d": 49,
+      "promo_pct": 20
+    },
+    {
+      "sku": "PIL-AA4",
+      "name": "AA batteries x4",
+      "category": "home",
+      "stock": 9,
+      "min_stock": 6,
+      "price": 19.9,
+      "cost": 10.5,
+      "sold_7d": 7
+    },
+    {
+      "sku": "CHA-50",
+      "name": "Herbal tea 50 g",
+      "category": "grocery",
+      "stock": 200,
+      "min_stock": 15,
+      "price": 9.9,
+      "cost": 5.1,
+      "sold_7d": 7
+    }
+  ]
+}
